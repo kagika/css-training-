@@ -1,0 +1,22 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    padding: 40px 50px;
+    display:grid;
+    grid-auto-rows: 200px;
+    grid-template-columns: repeat(auto-fit,minmax(100px,1fr));
+    gap: 30px;
+    justify-content: center;
+    grid-template-areas: "ob1 ob2 ob2 ob3"
+                "ob1 ob4 ob5 ob3"
+                "ob1 ob7  ob8 ob9";
+}
+
+.container-items{
+    background-color: blue;
+    text-align:center;
+}

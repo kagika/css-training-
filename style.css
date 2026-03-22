@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.dashboard {
+    display: grid;
+    height: 100vh;
+    gap: 10px;
+    grid-template-columns: 250px 1fr 1fr;
+}
+
+.sidebar {
+    background: #333;
+    color: white;
+    padding: 20px;
+}
+
+.main {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.widgets {
+    background: #ddd;
+    padding: 20px;
+}
+
+@media screen and (max-width:900px) {
+
+    .dashboard{
+    display: grid;
+    height: 100vh;
+    gap: 10px;
+    grid-template-columns: 1fr;
+
+
+    }
+    
+}
+
+.widgets{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+
+}
